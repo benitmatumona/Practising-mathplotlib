@@ -6,9 +6,9 @@ import matplotlib.pyplot as plt
 labels = ["A", "B", "C"]
 values = [1, 4, 10]
 
-bar = plt.bar(labels, values)
-bar[0].set_hatch("/")
-bar[1].set_hatch("\\")
-bar[2].set_hatch("|")
+bars = plt.bar(labels, values)
+patterns = ["/", "#", "*"]
 
+for i in range(len(bars)):
+    bars[i].set_hatch(patterns[i])
 plt.show()
