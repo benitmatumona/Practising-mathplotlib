@@ -6,6 +6,9 @@ import matplotlib.pyplot as plt
 labels = ["A", "B", "C"]
 values = [1, 4, 10]
 
-plt.bar(labels, values)
+bar = plt.bar(labels, values)
+bar[0].set_hatch("/")
+bar[1].set_hatch("\\")
+bar[2].set_hatch("|")
 
 plt.show()
